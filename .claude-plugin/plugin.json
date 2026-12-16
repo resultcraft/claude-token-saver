@@ -1,0 +1,6 @@
+{
+  "name": "claude-token-saver",
+  "version": "0.1.0",
+  "description": "Track Claude Code token usage locally and use a compact-context workflow.",
+  "hooks": "./hooks/hooks.json"
+}
